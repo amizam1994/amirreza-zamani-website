@@ -4,7 +4,7 @@
 
 A local prototype for one person who shares sleep and activity summaries. It checks how far a recipient's beliefs about a private care routine can move after each answer, including earlier answers the recipient still knows. The owner can inspect each decision, replay the calculations and choose a response policy. All bundled examples are synthetic.
 
-[Open the live demonstration](https://amizam1994.github.io/amirreza-zamani-website/health-twin.html) · [Download the project ZIP](https://amizam1994.github.io/amirreza-zamani-website/pointwise-health-twin/Health_Twin_Release.zip)
+[Read the research proposal](reports/Health_Twin_Proposal.pdf) · [Open the live demonstration](https://amizam1994.github.io/amirreza-zamani-website/health-twin.html) · [Download the project ZIP](https://amizam1994.github.io/amirreza-zamani-website/pointwise-health-twin/Health_Twin_Release.zip)
 
 Extract the ZIP into a new folder. Run all commands from that folder, where `reproduce.py` is located. If you cloned the website repository, first run `cd pointwise-health-twin`.
 
@@ -12,7 +12,7 @@ Extract the ZIP into a new folder. Run all commands from that folder, where `rep
 
 [Read the comparison paper](reports/Pointwise_Privacy_Comparison_New.pdf) · [Download the 40 scores](reports/comparison.csv) · [Inspect the synthetic demo](health-twin.html)
 
-Download the HTML file and open it locally to explore the receipt. The comparison paper is available under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+Download the HTML file and open it locally to explore the receipt. The proposal and comparison paper are available under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
 
 The researcher predicts a sleep or activity flag. The private attribute is the person's care routine. Under a limit of 20 percentage points on changes in event probabilities, mean accuracy across four synthetic settings was as follows.
 
