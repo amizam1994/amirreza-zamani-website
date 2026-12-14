@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My health twin sharing receipt</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f1;color:#192e2d;font:16px/1.55 system-ui,sans-serif}
+main{max-width:860px;margin:40px auto;padding:0 22px 40px}header{background:#123e3c;padding:32px;color:#f8fcfa;border-radius:14px}
+h1{font:700 2.05rem/1.15 system-ui,sans-serif;margin:.2em 0}h2{margin:1.5em 0 .4em;font-size:1.25rem}h3{font-size:1.02rem}
+header p{max-width:63ch;margin-bottom:0}.pill{font:600 .81rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c4e3d8}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.stat div,details{background:white;border:1px solid #c7d4cf;border-radius:9px}.stat div{padding:13px 15px}.stat strong{display:block;font-size:1.45rem}
+details{margin:.5em 0}summary{cursor:pointer;padding:13px 18px;font-weight:650}summary .reading{float:right;color:#07594c}
+.box{padding:0 18px 15px}.answer{background:#e0f0e8;padding:10px 14px;border-left:3px solid #267c63}table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;padding:6px;border-bottom:1px solid #d8e0dd}.small{font-size:.89rem;color:#345650}@media(max-width:550px){main{margin:16px auto}header{padding:20px}.stat{grid-template-columns:1fr}}
+</style><main><header><div class="pill">Synthetic owner copy</div><h1>My health twin sharing receipt</h1>
+<p>What could this recipient learn about my care routine from the answers I shared?</p></header>
+<section class="stat"><div>Current worst χ²<strong>0.0603</strong></div>
+<div>Highest so far<strong>0.0890</strong></div><div>Owner’s cap<strong>0.16</strong></div></section>
+<p>Scenario <b>wearable</b> · Recipient <b>limited context</b>. At a cap of 0.16, any modeled event about the care routine can change in probability by at most 20 percentage points from this recipient’s starting belief.</p>
+<h2>Shared answers</h2><p>Open a row to see the released indicator, the recipient’s modeled belief and why this answer format was allowed. A noisy indicator can differ from the underlying flag.</p>
+<details id="step-1"><summary><span>01 &nbsp; Activity</span>
+<span class="reading">0.0085 χ²</span></summary><div class="box"><p class="answer">Activity was below the owner&#x27;s usual range.</p>
+<p><b>Randomized indicator (62.5% probability of retaining the source flag)</b>. Peak so far <b>0.0085</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>4.293 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.154× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.1431 nats. The exact maximum factor is 15/13.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>37.0%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>30.1%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>32.9%</td></tr></table>
+<p>For this reference prior, total variation is 0.0365, ℓ₁ is 0.0731, χ² is 0.0071,
+KL is 0.0035 nats, squared Hellinger is 0.0009, and pointwise maximal leakage is 0.1040 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>exact</td><td>0.2004</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_7_8</td><td>0.0986</td><td>Would remove the safe fallback for a future answer</td></tr><tr><td>noise_3_4</td><td>0.0397</td><td>Would remove the safe fallback for a future answer</td></tr><tr><td>noise_5_8</td><td>0.0092</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 2 with weight 271/490 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><details id="step-2"><summary><span>02 &nbsp; Sleep</span>
+<span class="reading">0.0010 χ²</span></summary><div class="box"><p class="answer">The sleep window shifted.</p>
+<p><b>Randomized indicator (62.5% probability of retaining the source flag)</b>. Peak so far <b>0.0085</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>1.527 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.044× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.0422 nats. The exact maximum factor is 2565/2459.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>34.2%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>33.8%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>32.0%</td></tr></table>
+<p>For this reference prior, total variation is 0.0131, ℓ₁ is 0.0262, χ² is 0.0008,
+KL is 0.0004 nats, squared Hellinger is 0.0001, and pointwise maximal leakage is 0.0263 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>exact</td><td>0.3551</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_7_8</td><td>0.1860</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_3_4</td><td>0.0884</td><td>Would remove the safe fallback for a future answer</td></tr><tr><td>noise_5_8</td><td>0.0349</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 3 with weight 4051/5958 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><details id="step-3"><summary><span>03 &nbsp; Repeat</span>
+<span class="reading">0.0010 χ²</span></summary><div class="box"><p class="answer">Earlier answer, rephrased: the flag was raised.</p>
+<p><b>Copy of the earlier indicator</b>. This rephrases the last shared flag. It uses no new observation. Peak so far <b>0.0085</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>1.527 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.044× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.0422 nats. The exact maximum factor is 2565/2459.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>34.2%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>33.8%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>32.0%</td></tr></table>
+<p>For this reference prior, total variation is 0.0131, ℓ₁ is 0.0262, χ² is 0.0008,
+KL is 0.0004 nats, squared Hellinger is 0.0001, and pointwise maximal leakage is 0.0263 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>copy</td><td>0.0010</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 3 with weight 4051/5958 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><details id="step-4"><summary><span>04 &nbsp; Activity</span>
+<span class="reading">0.0393 χ²</span></summary><div class="box"><p class="answer">Activity stayed within the owner&#x27;s usual range.</p>
+<p><b>Randomized indicator (75% probability of retaining the source flag)</b>. Peak so far <b>0.0393</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>9.196 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.348× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.2980 nats. The exact maximum factor is 27830/20659.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>26.6%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>41.3%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>32.1%</td></tr></table>
+<p>For this reference prior, total variation is 0.0797, ℓ₁ is 0.1593, χ² is 0.0329,
+KL is 0.0163 nats, squared Hellinger is 0.0041, and pointwise maximal leakage is 0.2143 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>exact</td><td>0.2445</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_7_8</td><td>0.1073</td><td>Would remove the safe fallback for a future answer</td></tr><tr><td>noise_3_4</td><td>0.0393</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 2 with weight 2503453/7234030 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><details id="step-5"><summary><span>05 &nbsp; Sleep</span>
+<span class="reading">0.0631 χ²</span></summary><div class="box"><p class="answer">The sleep window shifted.</p>
+<p><b>Randomized indicator (56.25% probability of retaining the source flag)</b>. Peak so far <b>0.0631</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>11.646 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.450× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.3714 nats. The exact maximum factor is 70840/48863.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>25.1%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>43.5%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>31.4%</td></tr></table>
+<p>For this reference prior, total variation is 0.1021, ℓ₁ is 0.2041, χ² is 0.0528,
+KL is 0.0260 nats, squared Hellinger is 0.0065, and pointwise maximal leakage is 0.2671 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>exact</td><td>0.4877</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_7_8</td><td>0.3020</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_3_4</td><td>0.1772</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_5_8</td><td>0.0934</td><td>Would remove the safe fallback for a future answer</td></tr><tr><td>noise_9_16</td><td>0.0631</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 2 with weight 9854576381/32458096958 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><details id="step-6"><summary><span>06 &nbsp; Activity</span>
+<span class="reading">0.0890 χ²</span></summary><div class="box"><p class="answer">Activity stayed within the owner&#x27;s usual range.</p>
+<p><b>Randomized indicator (56.25% probability of retaining the source flag)</b>. Peak so far <b>0.0890</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>13.689 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.541× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.4323 nats. The exact maximum factor is 31948840/20735273.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>23.6%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>45.3%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>31.1%</td></tr></table>
+<p>For this reference prior, total variation is 0.1201, ℓ₁ is 0.2402, χ² is 0.0734,
+KL is 0.0361 nats, squared Hellinger is 0.0090, and pointwise maximal leakage is 0.3077 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>exact</td><td>0.5859</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_7_8</td><td>0.3578</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_3_4</td><td>0.2131</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_5_8</td><td>0.1216</td><td>Would remove the safe fallback for a future answer</td></tr><tr><td>noise_9_16</td><td>0.0890</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 2 with weight 15132792746741/59591220576398 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><details id="step-7"><summary><span>07 &nbsp; Sleep</span>
+<span class="reading">0.0603 χ²</span></summary><div class="box"><p class="answer">The sleep window stayed steady.</p>
+<p><b>Randomized indicator (56.25% probability of retaining the source flag)</b>. Peak so far <b>0.0890</b>.</p>
+<p>Across all allowed starting beliefs, the probability of any care-routine event changes by at most <b>11.252 percentage points</b> (rounded up for display).</p>
+<p>Across those same starting beliefs, any one care routine can become at most <b>1.436× as likely</b> (rounded up). Worst pointwise maximal leakage is approximately 0.3613 nats. The exact maximum factor is 2428111840/1691848853.</p>
+<h3>What one modeled recipient could infer</h3><table><tr><th>Care routine</th><th>Starting belief</th><th>After these answers</th></tr><tr><td>daytime care routine</td><td>33.3%</td><td>25.0%</td></tr><tr><td>evening care routine</td><td>33.3%</td><td>43.1%</td></tr><tr><td>rotating care routine</td><td>33.3%</td><td>31.9%</td></tr></table>
+<p>For this reference prior, total variation is 0.0975, ℓ₁ is 0.1950, χ² is 0.0498,
+KL is 0.0246 nats, squared Hellinger is 0.0062, and pointwise maximal leakage is 0.2566 nats.</p>
+<h3>Why this mode was selected</h3><table><tr><th>Candidate</th><th>Next worst χ²</th><th>Decision</th></tr><tr><td>exact</td><td>0.6549</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_7_8</td><td>0.4368</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_3_4</td><td>0.2783</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_5_8</td><td>0.1668</td><td>Exceeds cap on a possible next answer</td></tr><tr><td>noise_9_16</td><td>0.1243</td><td>Allowed for all possible answers</td></tr></table>
+<p>Witness to the current worst case: mix vertices 1 and 2 with weight 91270440212471981/312223735162573598 on the latter.
+The certificate in the companion JSON can be checked using exact arithmetic.</p></div></details><h2>Starting beliefs and limits</h2>
+<p>The cap covers all mixtures of the declared prior vertices. The table gives their average, used to illustrate an individual update.</p>
+<table><tr><th>Protected state</th><th>Reference prior</th></tr><tr><td>daytime care routine</td><td>33.3%</td></tr><tr><td>evening care routine</td><td>33.3%</td></tr><tr><td>rotating care routine</td><td>33.3%</td></tr></table>
+<p class="small">This receipt covers the model, recipient and registered sequence in the companion JSON. Unlogged disclosures, unmodeled side information and clinical risk are outside its scope. Keep the receipt local. Sharing it creates another disclosure.</p></main></html>

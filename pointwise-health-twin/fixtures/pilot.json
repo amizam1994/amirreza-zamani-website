@@ -1,0 +1,31 @@
+{
+  "license": "SPDX-License-Identifier: CC0-1.0",
+  "description": "Invented categorical care routines and binary aggregate flags for a single synthetic owner. All probabilities are design values. No person or clinical dataset is represented.",
+  "states": ["daytime care routine", "evening care routine", "rotating care routine"],
+  "chi2_budget": "4/25",
+  "profiles": {
+    "limited_context": [["1/3","1/3","1/3"],["3/5","1/5","1/5"],["1/5","3/5","1/5"],["1/5","1/5","3/5"]],
+    "schedule_context": [["7/10","1/5","1/10"],["1/2","2/5","1/10"],["11/20","3/20","3/10"]]
+  },
+  "templates": {
+    "activity": {"yes":"Activity was below the owner's usual range.","no":"Activity stayed within the owner's usual range.","withheld":"The activity flag was withheld."},
+    "sleep": {"yes":"The sleep window shifted.","no":"The sleep window stayed steady.","withheld":"The sleep flag was withheld."},
+    "repeat": {"yes":"Earlier answer, rephrased: the flag was raised.","no":"Earlier answer, rephrased: the flag was clear.","withheld":"Earlier answer, rephrased: the flag was withheld."}
+  },
+  "cases": {
+    "wearable": {
+      "schedule": ["activity","sleep","repeat","activity","sleep","activity","sleep"],
+      "channels": {
+        "activity": {"usual":["3/4","1/3","1/2"],"after_yes":["4/5","2/5","3/5"]},
+        "sleep": {"usual":["1/4","7/10","2/5"],"after_yes":["2/5","4/5","1/2"]}
+      }
+    },
+    "overlapping_signals": {
+      "schedule": ["sleep","activity","repeat","activity","sleep","sleep","activity"],
+      "channels": {
+        "activity": {"usual":["7/10","9/20","1/4"],"after_yes":["4/5","11/20","2/5"]},
+        "sleep": {"usual":["13/20","3/5","1/3"],"after_yes":["3/4","7/10","2/5"]}
+      }
+    }
+  }
+}

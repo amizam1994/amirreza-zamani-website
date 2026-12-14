@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: MIT
+__pycache__/
+*.pyc
+out/
+out_matlab/
+*demo-receipt.json
+owner-receipt.json
+
+*demo-receipt.html
+owner-receipt.html

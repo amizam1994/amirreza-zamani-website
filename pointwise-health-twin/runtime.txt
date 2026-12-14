@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: MIT
+CPython 3.12.16 (exact reference)
+GNU Octave 9.4.0 (independent double-precision reproduction of the MATLAB files)
+No external Python dependencies, MATLAB toolboxes or Octave packages.
+Diagnostic logarithms use nats. Primary decisions and all proof witnesses use rational arithmetic.

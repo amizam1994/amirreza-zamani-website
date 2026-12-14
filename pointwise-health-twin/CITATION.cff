@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: CC-BY-4.0
+cff-version: 1.2.0
+message: "Please cite the versioned software release and the underlying papers listed in METHODS.md."
+title: "Point-wise Privacy Receipts for Health Twin Sharing"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Zamani
+    given-names: Amirreza
+    orcid: "https://orcid.org/0000-0001-9296-4939"
+license: MIT

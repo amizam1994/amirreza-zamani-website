@@ -1,0 +1,41 @@
+spdx,signal_model,recipient_profile,privacy_limit,measure,accuracy_percent,gain_over_pml_percentage_points
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,20 percentage points,pearson,64.17737019,0.84830309
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,20 percentage points,pml,63.32906710,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,20 percentage points,tv,64.65905988,1.32999278
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,20 percentage points,hellinger,64.17737019,0.84830309
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,20 percentage points,kl,64.17737019,0.84830309
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,1.25 times,pearson,57.12962963,-0.16241917
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,1.25 times,pml,57.29204880,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,1.25 times,tv,57.12962963,-0.16241917
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,1.25 times,hellinger,57.12962963,-0.16241917
+SPDX-License-Identifier: CC0-1.0,wearable,limited_context,1.25 times,kl,57.12962963,-0.16241917
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,20 percentage points,pearson,64.88689878,-0.46287453
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,20 percentage points,pml,65.34977331,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,20 percentage points,tv,65.55619145,0.20641814
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,20 percentage points,hellinger,64.84178529,-0.50798802
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,20 percentage points,kl,64.90095555,-0.44881776
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,1.25 times,pearson,62.91666667,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,1.25 times,pml,62.91666667,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,1.25 times,tv,62.91666667,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,1.25 times,hellinger,62.91666667,0.00000000
+SPDX-License-Identifier: CC0-1.0,wearable,schedule_context,1.25 times,kl,62.91666667,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,20 percentage points,pearson,67.44693907,3.05397399
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,20 percentage points,pml,64.39296508,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,20 percentage points,tv,68.10820327,3.71523819
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,20 percentage points,hellinger,66.73750917,2.34454408
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,20 percentage points,kl,66.73750917,2.34454408
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,1.25 times,pearson,58.51851852,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,1.25 times,pml,58.51851852,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,1.25 times,tv,58.51851852,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,1.25 times,hellinger,58.51851852,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,limited_context,1.25 times,kl,58.51851852,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,20 percentage points,pearson,70.44850210,4.52257617
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,20 percentage points,pml,65.92592593,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,20 percentage points,tv,71.44954929,5.52362336
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,20 percentage points,hellinger,69.59532743,3.66940150
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,20 percentage points,kl,70.07329384,4.14736792
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,1.25 times,pearson,65.92592593,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,1.25 times,pml,65.92592593,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,1.25 times,tv,65.92592593,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,1.25 times,hellinger,65.92592593,0.00000000
+SPDX-License-Identifier: CC0-1.0,overlapping_signals,schedule_context,1.25 times,kl,65.92592593,0.00000000

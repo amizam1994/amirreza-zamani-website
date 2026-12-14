@@ -1,0 +1,738 @@
+{
+  "budget_chi2": "4/25",
+  "case": "overlapping_signals",
+  "license": "SPDX-License-Identifier: CC0-1.0",
+  "model_sha256": "7d097077445189addb55286d73c585eb196ab1fff9f5cf33288d99132ead750d",
+  "policy": "reserve",
+  "profile": "schedule_context",
+  "reserve_mode": "noise_9_16",
+  "schema": "1.0",
+  "steps": [
+    {
+      "chi2": "9577/526683",
+      "index": 1,
+      "mode": "noise_3_4",
+      "nominal": {
+        "chi2": "6779/609961",
+        "hellinger_squared": 0.0015336639,
+        "kl_nats": 0.005928659,
+        "l1": "181/2343",
+        "pml_nats": 0.0584380045,
+        "posterior": [
+          "483/781",
+          "18/71",
+          "100/781"
+        ],
+        "tv": "181/4686"
+      },
+      "outcome": "yes",
+      "peak_chi2": "9577/526683",
+      "preflight": [
+        {
+          "mode": "exact",
+          "outcomes": {
+            "no": {
+              "chi2": "9577/98283",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "9577/143883",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "no",
+              "yes",
+              "yes",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            "witness": {
+              "chi2": "18532297586256318633920227611906845094977/94784094303379451366505555090322255369428",
+              "left": 0,
+              "right": 2,
+              "weight_right": "2290188430361404433010555143299/2332661364054073350112186572676"
+            }
+          }
+        },
+        {
+          "mode": "noise_7_8",
+          "outcomes": {
+            "no": {
+              "chi2": "28731/552049",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "28731/734449",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "no",
+              "no",
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            "witness": {
+              "chi2": "69589199853649503673/400246046766232053267",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_3_4",
+          "outcomes": {
+            "no": {
+              "chi2": "9577/435483",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "9577/526683",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "sleep",
+      "text": "The sleep window shifted.",
+      "tv_interval": [
+        "64315/1048576",
+        "16079/262144"
+      ]
+    },
+    {
+      "chi2": "433989/5958481",
+      "index": 2,
+      "mode": "noise_3_4",
+      "nominal": {
+        "chi2": "111821/2380849",
+        "hellinger_squared": 0.0067800761,
+        "kl_nats": 0.0257177623,
+        "l1": "1757/9258",
+        "pml_nats": 0.1507191903,
+        "posterior": [
+          "2093/3086",
+          "693/3086",
+          "150/1543"
+        ],
+        "tv": "1757/18516"
+      },
+      "outcome": "yes",
+      "peak_chi2": "433989/5958481",
+      "preflight": [
+        {
+          "mode": "exact",
+          "outcomes": {
+            "no": {
+              "chi2": "383658017/2460692988",
+              "left": 0,
+              "right": 2,
+              "weight_right": "617312/3887713"
+            },
+            "yes": {
+              "chi2": "3278233/23302107",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "yes",
+              "yes",
+              "yes"
+            ],
+            "witness": {
+              "chi2": "9027549891/55068600889",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_7_8",
+          "outcomes": {
+            "no": {
+              "chi2": "505849/9295151",
+              "left": 0,
+              "right": 1,
+              "weight_right": "479201/914760"
+            },
+            "yes": {
+              "chi2": "4351769/40997976",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "yes",
+              "yes",
+              "yes",
+              "yes",
+              "yes"
+            ],
+            "witness": {
+              "chi2": "1547856975301677171/9537575068084682089",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_3_4",
+          "outcomes": {
+            "no": {
+              "chi2": "46681/3033569",
+              "left": 0,
+              "right": 1,
+              "weight_right": "77947/79920"
+            },
+            "yes": {
+              "chi2": "433989/5958481",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "activity",
+      "text": "Activity was below the owner's usual range.",
+      "tv_interval": [
+        "32427/262144",
+        "129709/1048576"
+      ]
+    },
+    {
+      "chi2": "433989/5958481",
+      "index": 3,
+      "mode": "copy",
+      "nominal": {
+        "chi2": "111821/2380849",
+        "hellinger_squared": 0.0067800761,
+        "kl_nats": 0.0257177623,
+        "l1": "1757/9258",
+        "pml_nats": 0.1507191903,
+        "posterior": [
+          "2093/3086",
+          "693/3086",
+          "150/1543"
+        ],
+        "tv": "1757/18516"
+      },
+      "outcome": "yes",
+      "peak_chi2": "433989/5958481",
+      "preflight": [
+        {
+          "mode": "copy",
+          "outcomes": {
+            "yes": {
+              "chi2": "433989/5958481",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "repeat",
+      "text": "Earlier answer, rephrased: the flag was raised.",
+      "tv_interval": [
+        "32427/262144",
+        "129709/1048576"
+      ]
+    },
+    {
+      "chi2": "7505376291/138334156489",
+      "index": 4,
+      "mode": "noise_9_16",
+      "nominal": {
+        "chi2": "1879701179/54863224441",
+        "hellinger_squared": 0.0048996974,
+        "kl_nats": 0.0186676453,
+        "l1": "218981/1405374",
+        "pml_nats": 0.1253607681,
+        "posterior": [
+          "154882/234229",
+          "54747/234229",
+          "24600/234229"
+        ],
+        "tv": "218981/2810748"
+      },
+      "outcome": "no",
+      "peak_chi2": "433989/5958481",
+      "preflight": [
+        {
+          "mode": "exact",
+          "outcomes": {
+            "no": {
+              "chi2": "3561413/50066712",
+              "left": 0,
+              "right": 1,
+              "weight_right": "1567981/2891825"
+            },
+            "yes": {
+              "chi2": "1046167371/4549097809",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_7_8",
+          "outcomes": {
+            "no": {
+              "chi2": "22227019/1368186121",
+              "left": 1,
+              "right": 1,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "12123113499/63081847921",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_3_4",
+          "outcomes": {
+            "no": {
+              "chi2": "6774201/567550379",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "2064433491/13518015289",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "yes",
+              "yes"
+            ],
+            "witness": {
+              "chi2": "4047859407699/23788747871641",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_5_8",
+          "outcomes": {
+            "no": {
+              "chi2": "1162704771/31206282409",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "5142539331/45756204649",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "yes",
+              "yes",
+              "yes",
+              "yes"
+            ],
+            "witness": {
+              "chi2": "169234282236010957371/999749425136687049889",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_9_16",
+          "outcomes": {
+            "no": {
+              "chi2": "7505376291/138334156489",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "15465045411/167434000969",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "activity",
+      "text": "Activity stayed within the owner's usual range.",
+      "tv_interval": [
+        "109451/1048576",
+        "27363/262144"
+      ]
+    },
+    {
+      "chi2": "224094292893/2016188627042",
+      "index": 5,
+      "mode": "noise_3_4",
+      "nominal": {
+        "chi2": "11043110831/167490187240",
+        "hellinger_squared": 0.0103609376,
+        "kl_nats": 0.0380517094,
+        "l1": "813799/3882540",
+        "pml_nats": 0.1652273233,
+        "posterior": [
+          "1781143/2588360",
+          "602217/2588360",
+          "5125/64709"
+        ],
+        "tv": "813799/7765080"
+      },
+      "outcome": "yes",
+      "peak_chi2": "224094292893/2016188627042",
+      "preflight": [
+        {
+          "mode": "exact",
+          "outcomes": {
+            "no": {
+              "chi2": "62259419375171449/39013096650733445352",
+              "left": 1,
+              "right": 2,
+              "weight_right": "125720287288742/252922860132861"
+            },
+            "yes": {
+              "chi2": "821061776499/4650453433081",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_7_8",
+          "outcomes": {
+            "no": {
+              "chi2": "29605149549/10719671876281",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "2482341218469/17343634955761",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "yes",
+              "yes",
+              "yes"
+            ],
+            "witness": {
+              "chi2": "156723980264274054051/867057234005552346409",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_3_4",
+          "outcomes": {
+            "no": {
+              "chi2": "19699620483/1464191703752",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "224094292893/2016188627042",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "sleep",
+      "text": "The sleep window shifted.",
+      "tv_interval": [
+        "19257/131072",
+        "154057/1048576"
+      ]
+    },
+    {
+      "chi2": "2951529128559457/31236263781750963",
+      "index": 6,
+      "mode": "noise_9_16",
+      "nominal": {
+        "chi2": "2185754735065667/38480400031223089",
+        "hellinger_squared": 0.0087042675,
+        "kl_nats": 0.0322905457,
+        "l1": "9994747/51173274",
+        "pml_nats": 0.1547877571,
+        "posterior": [
+          "5808075/8528879",
+          "45768492/196164217",
+          "16810000/196164217"
+        ],
+        "tv": "9994747/102346548"
+      },
+      "outcome": "no",
+      "peak_chi2": "224094292893/2016188627042",
+      "preflight": [
+        {
+          "mode": "exact",
+          "outcomes": {
+            "no": {
+              "chi2": "103504315969/153982313099521",
+              "left": 1,
+              "right": 1,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "232479124735777/1020658612475043",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_7_8",
+          "outcomes": {
+            "no": {
+              "chi2": "211725590615739/13253892493053601",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "8577598524845499/42504802613291041",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_3_4",
+          "outcomes": {
+            "no": {
+              "chi2": "5743320011267/128620144766553",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "1583841716076771/9119616464002489",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_5_8",
+          "outcomes": {
+            "no": {
+              "chi2": "33544463148819/431883668439721",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "1477434335234017/10304201042319603",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": {
+            "outcomes": [
+              "yes",
+              "yes"
+            ],
+            "witness": {
+              "chi2": "333728636817239017/2028437393763852603",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          }
+        },
+        {
+          "mode": "noise_9_16",
+          "outcomes": {
+            "no": {
+              "chi2": "2951529128559457/31236263781750963",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "14431836008498211/113209398092077849",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "sleep",
+      "text": "The sleep window stayed steady.",
+      "tv_interval": [
+        "71171/524288",
+        "142343/1048576"
+      ]
+    },
+    {
+      "chi2": "35664083421061/649666326112224",
+      "index": 7,
+      "mode": "noise_5_8",
+      "nominal": {
+        "chi2": "171800152047789/5341823200849538",
+        "hellinger_squared": 0.0048053644,
+        "kl_nats": 0.0180388322,
+        "l1": "20162113/155042589",
+        "pml_nats": 0.102357988,
+        "posterior": [
+          "10275825/15901804",
+          "52125227/206723452",
+          "5253125/51680863"
+        ],
+        "tv": "20162113/310085178"
+      },
+      "outcome": "no",
+      "peak_chi2": "224094292893/2016188627042",
+      "preflight": [
+        {
+          "mode": "exact",
+          "outcomes": {
+            "no": {
+              "chi2": "73592629754661/2140421258094820",
+              "left": 0,
+              "right": 1,
+              "weight_right": "795620576259763/836227549176662"
+            },
+            "yes": {
+              "chi2": "338796856180157473/1081772153177987907",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_7_8",
+          "outcomes": {
+            "no": {
+              "chi2": "305278306258887153510557912549/19676339398360279822841878917693",
+              "left": 1,
+              "right": 2,
+              "weight_right": "161103030983418952504562/354262144079589805863245"
+            },
+            "yes": {
+              "chi2": "126785421882142961/500984855403916824",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_3_4",
+          "outcomes": {
+            "no": {
+              "chi2": "17179335928216057/648818026073070363",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "6703484011035811/34267579144891849",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        },
+        {
+          "mode": "noise_5_8",
+          "outcomes": {
+            "no": {
+              "chi2": "35664083421061/649666326112224",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            },
+            "yes": {
+              "chi2": "60533264890600199/425768465745363366",
+              "left": 2,
+              "right": 2,
+              "weight_right": "0"
+            }
+          },
+          "unsafe_tail": null
+        }
+      ],
+      "request": "activity",
+      "text": "Activity stayed within the owner's usual range.",
+      "tv_interval": [
+        "111241/1048576",
+        "55621/524288"
+      ]
+    }
+  ]
+}
